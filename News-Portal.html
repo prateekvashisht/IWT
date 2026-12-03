@@ -1,0 +1,226 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Daily News Portal</title>
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #f2f2f2;
+        }
+
+        header {
+            background-color: #14213d;
+            color: white;
+            padding: 2vh 4vw;
+            text-align: center;
+        }
+
+        header h1 {
+            font-size: 2.5rem;
+        }
+
+        nav {
+            background-color: #e63946;
+            padding: 1rem;
+            text-align: center;
+        }
+
+        nav a {
+            color: white;
+            text-decoration: none;
+            margin: 0 1rem;
+            font-size: 1rem;
+        }
+
+        .container {
+            width: 90%;
+            margin: 2rem auto;
+            display: flex;
+            gap: 2%;
+        }
+
+        .news {
+            width: 70%;
+        }
+
+        .news-card {
+            background-color: white;
+            padding: 1.5rem;
+            margin-bottom: 1.5rem;
+            border-radius: 10px;
+        }
+
+        .news-card h2 {
+            color: #14213d;
+            margin-bottom: 1rem;
+        }
+
+        .news-card p {
+            line-height: 1.6;
+            font-size: 1rem;
+        }
+
+        .news-card img {
+            width: 100%;
+            height: 30vh;
+            object-fit: cover;
+            margin-bottom: 1rem;
+        }
+
+        aside {
+            width: 28%;
+            background-color: white;
+            padding: 1.5rem;
+            border-radius: 10px;
+            height: fit-content;
+        }
+
+        aside h2 {
+            margin-bottom: 1rem;
+        }
+
+        aside p {
+            margin-bottom: 1rem;
+        }
+
+        footer {
+            background-color: #14213d;
+            color: white;
+            text-align: center;
+            padding: 1.5rem;
+        }
+
+        @media (max-width: 768px) {
+            .container {
+                width: 95%;
+                flex-direction: column;
+            }
+
+            .news {
+                width: 100%;
+            }
+
+            aside {
+                width: 100%;
+            }
+
+            header h1 {
+                font-size: 2rem;
+            }
+        }
+
+        @media (max-width: 480px) {
+            header {
+                padding: 2vh 3vw;
+            }
+
+            header h1 {
+                font-size: 1.5rem;
+            }
+
+            nav a {
+                display: inline-block;
+                margin: 0.4rem;
+                font-size: 0.9rem;
+            }
+
+            .container {
+                width: 95%;
+                margin: 1rem auto;
+            }
+
+            .news-card {
+                padding: 1rem;
+            }
+
+            .news-card img {
+                height: 22vh;
+            }
+
+            .news-card h2 {
+                font-size: 1.2rem;
+            }
+
+            .news-card p {
+                font-size: 0.9rem;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <header>
+        <h1>DAILY NEWS</h1>
+        <p>Your source for latest updates</p>
+    </header>
+
+    <nav>
+        <a href="#home">Home</a>
+        <a href="#world">World</a>
+        <a href="#sports">Sports</a>
+        <a href="#technology">Technology</a>
+    </nav>
+
+    <div class="container" id="home">
+
+        <main class="news">
+
+            <article class="news-card" id="world">
+                <img src="https://placehold.co/800x400/315efb/ffffff?text=World+News"
+                     alt="Illustration representing world news">
+                <h2>Latest World News</h2>
+                <p>
+                    Read the latest international news, global events
+                    and important updates from around the world.
+                </p>
+            </article>
+
+            <article class="news-card" id="sports">
+                <img src="https://placehold.co/800x400/16865b/ffffff?text=Sports+News"
+                     alt="Illustration representing sports news">
+                <h2>Sports Updates</h2>
+                <p>
+                    Get the latest sports news, match updates,
+                    tournament information and player achievements.
+                </p>
+            </article>
+
+            <article class="news-card" id="technology">
+                <img src="https://placehold.co/800x400/7544aa/ffffff?text=Technology+News"
+                     alt="Illustration representing technology news">
+                <h2>Technology News</h2>
+                <p>
+                    Explore new technologies, artificial intelligence,
+                    gadgets and digital innovations.
+                </p>
+            </article>
+
+        </main>
+
+        <aside>
+            <h2>Trending News</h2>
+            <p>1. Latest technology updates</p>
+            <p>2. International sports events</p>
+            <p>3. Education news</p>
+            <p>4. Business updates</p>
+        </aside>
+
+    </div>
+
+    <footer>
+        <p>&copy; 2026 Daily News Portal. All Rights Reserved.</p>
+    </footer>
+
+</body>
+</html>
