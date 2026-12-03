@@ -1,47 +1,63 @@
+
 <!DOCTYPE html>
 <html lang="en">
 <head>
-<title>Form Validation</title>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Student Registration Form</title>
 </head>
+
 <body>
 
-<h1>Registration Form with Validation</h1>
-<form action="/submit" method="post">
+    <h1>Student Registration Form</h1>
 
-  <label for="username">Username:</label>
-  <input type="text" id="username" name="username" required minlength="4" maxlength="15">
-  <p>Constraint: required, minimum 4 characters, maximum 15 characters.</p>
+    <form>
 
-  <label for="age">Age:</label>
-  <input type="number" id="age" name="age" min="18" max="60" required>
-  <p>Constraint: required, numeric value, minimum 18, maximum 60.</p>
+        <label>Full Name:</label>
+        <input type="text" name="fullname" placeholder="Enter your name">
+        <br><br>
 
-  <label for="email">Email:</label>
-  <input type="email" id="email" name="email" required>
-  <p>Constraint: required, must be a valid email address format.</p>
+        <label>Email:</label>
+        <input type="email" name="email" placeholder="Enter your email">
+        <br><br>
 
-  <label for="phone">Phone:</label>
-  <input type="text" id="phone" name="phone" pattern="[0-9]{10}" required>
-  <p>Constraint: required, pattern must match exactly 10 digits (0-9).</p>
+        <label>Password:</label>
+        <input type="password" name="password" placeholder="Enter password">
+        <br><br>
 
-  <label for="website">Website:</label>
-  <input type="url" id="website" name="website">
-  <p>Constraint: must be a valid URL format (optional field).</p>
+        <label>Gender:</label>
+        <input type="radio" name="gender" value="Male"> Male
+        <input type="radio" name="gender" value="Female"> Female
+        <input type="radio" name="gender" value="Other"> Other
+        <br><br>
 
-  <label for="dob">Date of Birth:</label>
-  <input type="date" id="dob" name="dob" required>
-  <p>Constraint: required, must be a valid calendar date.</p>
+        <label>Hobbies:</label>
+        <input type="checkbox" name="hobby" value="Sports"> Sports
+        <input type="checkbox" name="hobby" value="Music"> Music
+        <input type="checkbox" name="hobby" value="Reading"> Reading
+        <input type="checkbox" name="hobby" value="Coding"> Coding
+        <br><br>
 
-  <label for="code">Read-only field:</label>
-  <input type="text" id="code" name="code" value="CSE101" readonly>
-  <p>Constraint: readonly, the field cannot be edited by the user.</p>
+        <label>Select Course:</label>
+        <select name="course">
+            <option value="">Select Course</option>
+            <option value="BTech CSE">B.Tech CSE</option>
+            <option value="BCA">BCA</option>
+            <option value="MCA">MCA</option>
+            <option value="BBA">BBA</option>
+        </select>
+        <br><br>
 
-  <label for="roll">Disabled field:</label>
-  <input type="text" id="roll" name="roll" value="Not applicable" disabled>
-  <p>Constraint: disabled, the field is not editable and not submitted with the form.</p>
+        <label>Address:</label>
+        <br>
+        <textarea name="address" rows="5" cols="30"
+        placeholder="Enter your address"></textarea>
+        <br><br>
 
-  <input type="submit" value="Register">
+        <input type="submit" value="Register">
+        <input type="reset" value="Clear">
 
-</form>
+    </form>
+
 </body>
 </html>
